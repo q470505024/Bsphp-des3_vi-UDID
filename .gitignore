@@ -1,0 +1,13 @@
+# Theos build artifacts
+.theos/
+packages/
+obj/
+.layout/
+
+# macOS metadata
+.DS_Store
+
+# Archives
+*.deb
+*.ipa
+*.zip
