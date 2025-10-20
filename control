@@ -1,0 +1,8 @@
+Package: com.example.sampletweak
+Name: SampleTweak
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Sample Theos tweak that logs at SpringBoard start (rootless)
+Maintainer: Sample Maintainer <maintainer@example.com>
+Depends: mobilesubstrate | substitute, firmware (>= 14.0)
+Section: Tweaks
